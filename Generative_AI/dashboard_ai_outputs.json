@@ -1,0 +1,106 @@
+[
+  {
+    "customer_id": "18124",
+    "action_level": "Manual review",
+    "headline": "Moderate-high predicted default risk (54.72%) driven by past delinquency, revolving balance, and high utilization.",
+    "evidence": [
+      {
+        "fact": "September status was paid the minimum (revolving credit) on a bill of NT$34,604 with a payment of NT$1,900",
+        "source_field": "September status",
+        "effect": "raises risk"
+      },
+      {
+        "fact": "Recorded 1 of 6 months late in the last 6 months, having been 2 months late in May",
+        "source_field": "Months late",
+        "effect": "raises risk"
+      },
+      {
+        "fact": "Latest bill uses 57.7% of the NT$60,000 credit limit",
+        "source_field": "Utilization",
+        "effect": "raises risk"
+      },
+      {
+        "fact": "6-month payment ratio is low at 4.5%",
+        "source_field": "Payment ratio",
+        "effect": "raises risk"
+      }
+    ],
+    "segment_context": "Belongs to the Active On-Time Payers segment (13.8% historical segment default rate), but individual performance indicators show substantially higher risk than this segment average.",
+    "uncertainty": "The customer's high predicted default probability (54.72%) conflicts with the low historical default rate of the assigned segment (13.8%). Additionally, the default probability of 54.72% is within 5 percentage points of the 50% policy boundary.",
+    "next_steps": [
+      "Conduct a manual review of account history and repayment capacity",
+      "Suspend eligibility for credit-limit increases and promotional offers pending review decision"
+    ],
+    "human_review_required": true
+  },
+  {
+    "customer_id": "9727",
+    "action_level": "Enhanced monitoring",
+    "headline": "Default probability of 49.8% requires enhanced monitoring despite a flawless 6-month repayment record.",
+    "evidence": [
+      {
+        "fact": "Status paid in full for September and all prior months (April through August)",
+        "source_field": "Monthly history",
+        "effect": "lowers risk"
+      },
+      {
+        "fact": "0 of 6 months late over the last 6 months",
+        "source_field": "Months late",
+        "effect": "lowers risk"
+      },
+      {
+        "fact": "Latest utilization is low at 0.2%",
+        "source_field": "Utilization",
+        "effect": "lowers risk"
+      },
+      {
+        "fact": "Payment ratio is 100.0% over 6 months",
+        "source_field": "Payment ratio",
+        "effect": "lowers risk"
+      }
+    ],
+    "segment_context": "Assigned to the Low-Activity Cardholders segment, which has a historical default rate of 21.5%.",
+    "uncertainty": "The customer's clean payment record (0 months late, 100% payment ratio, full payments) conflicts with the model's high default probability of 49.8%. Furthermore, the 49.8% probability is within 5 percentage points of the 50.0% policy threshold for Manual review.",
+    "next_steps": [
+      "Initiate enhanced monitoring per decision policy",
+      "Perform human review to resolve the conflict between perfect repayment history and high model probability",
+      "Monitor account for any unexpected spending spikes"
+    ],
+    "human_review_required": true
+  },
+  {
+    "customer_id": "24891",
+    "action_level": "Urgent intervention",
+    "headline": "High default risk (69.01%) driven by repeated late payments and 95.7% credit utilization.",
+    "evidence": [
+      {
+        "fact": "4 of the last 6 months were late",
+        "source_field": "Months late",
+        "effect": "raises risk"
+      },
+      {
+        "fact": "September status was paid minimum, with April through July recorded as 2 months late",
+        "source_field": "Monthly history",
+        "effect": "raises risk"
+      },
+      {
+        "fact": "Latest bill uses 95.7% of the credit limit",
+        "source_field": "Utilization",
+        "effect": "raises risk"
+      },
+      {
+        "fact": "6-month payment ratio is low at 24.3%",
+        "source_field": "Payment ratio",
+        "effect": "raises risk"
+      }
+    ],
+    "segment_context": "Belongs to the Chronic Late Payers (High risk) segment with a 57.6% segment default rate; individual evaluation reflects high segment risk.",
+    "uncertainty": "The default probability of 69.01% is within 5 percentage points of the 65% policy boundary for Urgent intervention. Additionally, recent status improved to paid minimum in August and September with a large NT$65,007 payment in July, contrasting with the prior 2 months late status.",
+    "next_steps": [
+      "Freeze credit limit increases",
+      "Contact customer for repayment plans",
+      "Prioritize in collections and review the case manually"
+    ],
+    "human_review_required": true
+  }
+]
