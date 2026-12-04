@@ -23,7 +23,8 @@ Dataset source: https://www.kaggle.com/datasets/uciml/default-of-credit-card-cli
 
 ## Project Goal
 
-The goal of this project is to explore and preprocess the dataset, train machine learning models, and evaluate their performance in predicting credit card default. The project aims to investigate how effectively machine learning can support credit risk assessment.
+The goal of this project is to build an executive decision-support system for credit card default risk. Phase 1 explores and preprocesses the data and trains supervised models to predict default. Phase 2 segments clients with clustering, uses Generative AI to turn model results into decision memos, and brings everything together in an interactive executive dashboard.
+
 
 ## How to Run
 
