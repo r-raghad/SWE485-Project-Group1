@@ -16,12 +16,12 @@ All members contributed to documentation, interpretation, and integration.
 
 | # | Member | Main Responsibility | ML Contribution |
 |---|---|---|---|
-| 1 | Joud Alkahtani | Data Preparation + Clustering Algorithm 1 | K-Means (Unsupervised) |
-| 2 | Salma Alfehaid | Clustering Algorithm 2 | Gaussian Mixture Model (Unsupervised) |
-| 3 | Judi Abdelrahman | Clustering Evaluation + Analysis | Cluster Evaluation, Profiles + Integration (Unsupervised) |
-| 4 | Layan Alshamer | Generative AI Setup + Prompt Template 1 | Gemini API Setup + PT-01 (Generative AI) |
-| 5 | Raghad Abomahmoud | Prompt Template 2 + Testing | PT-02 + Prompt Comparison (Generative AI) |
-| 6 | Retaj Alshaiban | GenAI Evaluation + Integration | Prompt Evaluation + Best Prompt Selection (Generative AI) |
-| 7 | Hayfa Alruwaita | Dashboard Development | Integration of Supervised, Unsupervised and GenAI Outputs |
+| 1 | Joud Alkahtani | Data Preparation + Clustering Algorithm 1 | K-Means implementation, optimal number of clusters |
+| 2 | Salma Alfehaid | Clustering Algorithm 2 | Gaussian Mixture Model, parameter tuning, comparison with K-Means |
+| 3 | Judi Abdelrahman | Clustering Evaluation & Analysis | Evaluation metrics, cluster profiles, integration preparation |
+| 4 | Layan Alshamer | Generative AI Setup + Prompt Template 1 | Gemini API setup, PT-01 design and testing |
+| 5 | Raghad Abomahmoud | Prompt Template 2 + Testing | PT-02 design, testing and output comparison |
+| 6 | Retaj Alshaiban | GenAI Evaluation & Integration | Prompt comparison, quantitative metrics, best prompt selection |
+| 7 | Hayfa Alruwaita | Dashboard Development | Streamlit dashboard, visual analytics, README setup |
 
 All members contributed to documentation, interpretation, and integration.

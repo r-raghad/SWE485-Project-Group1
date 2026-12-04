@@ -32,6 +32,30 @@
 
 **Usage:** Used to understand how GridSearchCV can tune SVM hyperparameters and help select suitable parameter values.
 
+[9] Scikit-learn developers, "Clustering," scikit-learn Documentation. [Online]. Available: https://scikit-learn.org/stable/modules/clustering.html
+
+**Usage:** Used to apply K-Means and to compute the Silhouette, Davies-Bouldin and Calinski-Harabasz scores.
+
+[10] P. J. Rousseeuw, "Silhouettes: A graphical aid to the interpretation and validation of cluster analysis," Journal of Computational and Applied Mathematics, vol. 20, pp. 53–65, 1987.
+
+**Usage:** Used to understand and interpret the Silhouette score.
+
+[11] D. L. Davies and D. W. Bouldin, "A cluster separation measure," IEEE Transactions on Pattern Analysis and Machine Intelligence, vol. PAMI-1, no. 2, pp. 224–227, 1979.
+
+**Usage:** Used to understand the Davies-Bouldin index.
+
+[12] E. Amigó, J. Gonzalo, J. Artiles and F. Verdejo, "A comparison of extrinsic clustering evaluation metrics based on formal constraints," Information Retrieval, vol. 12, no. 4, pp. 461–486, 2009.
+
+**Usage:** Used to compute BCubed precision and recall for external validation.
+
+[13] Google AI for Developers, "Gemini API Documentation." [Online]. Available: https://ai.google.dev/gemini-api/docs
+
+**Usage:** Used to set up the Gemini model, call the API and enable JSON output.
+
+[14] Streamlit, "Streamlit Documentation." [Online]. Available: https://docs.streamlit.io/
+
+**Usage:** Used to build and deploy the executive dashboard.
+
 ## Use of Assistive Tools
 
 ChatGPT was used to assist with project documentation, improve wording and phrasing, and suggest ideas during project development.
