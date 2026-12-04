@@ -61,6 +61,21 @@ Therefore, generated recommendations should
 support human decision-making rather than
 replace it.
 
+### 4. References
+
+The design of PT-01 is consistent with prompt
+engineering best practices, including clear
+instructions, relevant context, predefined
+response formats, and iterative prompt testing.
+
+- Google AI for Developers. (n.d.).
+  *Prompt Design Strategies.*
+  https://ai.google.dev/gemini-api/docs/prompting-strategies
+
+- Google Cloud. (n.d.).
+  *Introduction to Prompting.*
+  https://cloud.google.com/vertex-ai/generative-ai/docs/learn/prompts/introduction-prompt-design
+
 ---
 
 ## PT-02: Customer-Level Risk Decision Memo
@@ -182,8 +197,7 @@ review, not to make the final credit decision.
 
 ### 4. References to Prompt Engineering Best Practices
 
-The following practices and sources guided the
-design of PT-02:
+The following practices and sources guided the design of PT-02:
 
 - **One-shot example:** providing a worked
   example in the prompt to guide the format and
