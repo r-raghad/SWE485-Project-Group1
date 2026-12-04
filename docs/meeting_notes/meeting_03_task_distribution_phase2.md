@@ -1,6 +1,6 @@
 # Meeting 3: Task Distribution – Phase 2
 
-**Date:** November 15
+**Date:** November 5
 
 **Attendees:** All seven team members
 
@@ -10,10 +10,9 @@
 - Distributed the Phase 2 tasks among the seven team members, rotating roles from Phase 1 so that each member gains experience in a different component.
 
 ## Decisions
-- Unsupervised Learning: K-Means (Member 1), Gaussian Mixture Model (Member 2), and clustering evaluation and analysis (Member 3).
-- Generative AI: API setup and Prompt Template 1 (Member 4), Prompt Template 2 and testing (Member 5), and prompt evaluation and integration (Member 6).
-- Dashboard: design and development of the executive dashboard (Member 7).
-- Each member would save their outputs in the agreed repository folders so the next members could build on them.
+- Each member would take responsibility for the assigned Phase 2 tasks.
+- Members would build on the outputs of the previous parts, so the clustering results support the Generative AI prompts and the dashboard.
+- All members would contribute to documentation and interpretation of the results.
 
 ## Outcome
 The team agreed on a clear division of responsibilities for Phase 2. The task distribution is documented in `docs/task_distribution.md`.
